@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.egg
+.eggs/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# PyPI credentials — NEVER commit
+.pypirc
+.twine*
+
+# Old layout artifacts (superseded by src/s_server/)
+/server.py
+/core/
+/static/
+
+# OS clutter
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s-server"
+version = "0.1.0"
+description = "A tiny LAN file server with a browser UI, image/video preview, and access-code auth."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Siza" }]
+keywords = ["http", "file-server", "lan", "static", "cli", "termux"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+dependencies = []
+
+[project.scripts]
+s-server = "s_server.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/s-server"
+Repository = "https://github.com/YOUR_USERNAME/s-server"
+Issues = "https://github.com/YOUR_USERNAME/s-server/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
