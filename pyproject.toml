@@ -31,9 +31,9 @@ dependencies = []
 s-server = "s_server.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/s-server"
-Repository = "https://github.com/YOUR_USERNAME/s-server"
-Issues = "https://github.com/YOUR_USERNAME/s-server/issues"
+Homepage = "https://github.com/Sizasutfu/s-server"
+Repository = "https://github.com/Sizasutfu/s-server"
+Issues = "https://github.com/Sizasutfu/s-server/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
